@@ -1,0 +1,14 @@
+# Environments
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Secrets (Never commit keys)
+.env
+
+# Logs & Local DBs
+*.log
+*.db
+*.sqlite
